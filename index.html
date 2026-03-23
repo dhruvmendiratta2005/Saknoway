@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Sakshi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div id="particles-js"></div>
+
+    <div class="container">
+        <!-- Story Screen 1 -->
+        <div class="screen active" id="screen-1">
+            <h1>Hey Sakshi...</h1>
+            <p>I know it's been a while.</p>
+            <button class="next-btn" onclick="nextScreen(2)">Next</button>
+        </div>
+
+        <!-- Story Screen 2 -->
+        <div class="screen" id="screen-2">
+            <h1>2024 was wild</h1>
+            <p>We had our ups and downs, our laughs and our fights...</p>
+            <button class="next-btn" onclick="nextScreen(3)">Keep going</button>
+        </div>
+
+        <!-- Story Screen 3 -->
+        <div class="screen" id="screen-3">
+            <h1>But...</h1>
+            <p>I realized I don't want to do this without you.</p>
+            <p>I miss us.</p>
+            <button class="next-btn" onclick="nextScreen(4)">One last thing</button>
+        </div>
+
+        <!-- Proposal Screen -->
+        <div class="screen proposal" id="screen-4">
+            <h1>Sakshi,</h1>
+            <p>Will you give us another chance and go out with me again? ❤️</p>
+            <div class="buttons">
+                <button class="btn yes-btn" onclick="sayYes()">YES!</button>
+                <button class="btn no-btn" id="no-btn">No</button>
+            </div>
+        </div>
+
+        <!-- Success Screen -->
+        <div class="screen success" id="screen-5">
+            <h1 class="heartbeat">I knew it! <span class="emoji">🥰</span></h1>
+            <p class="fade-in-1">Can't wait for our next date. I'll make it special!</p>
+
+            <div class="ig-message delay-fade">
+                <p class="ig-main-text">text me with an emoji on instagram</p>
+                <p class="ig-sub-text">(i know u dont like emojis but if u send one ill know that u care )</p>
+                <a href="https://www.instagram.com/lostwithdhroov/" target="_blank" class="ig-btn">
+                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"
+                        stroke-linecap="round" stroke-linejoin="round" class="ig-icon">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                    Message Me
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Confetti script -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
